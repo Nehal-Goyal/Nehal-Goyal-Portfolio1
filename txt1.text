@@ -1,0 +1,83 @@
+You are a senior front-end engineer and UI designer. In this empty folder,
+create a production-ready personal portfolio website using Next.js (App
+Router), TypeScript and Tailwind CSS. It will be shown to recruiters, so it
+must be professional, simple and easy to scan. It will be deployed on Vercel
+and pushed to GitHub.
+
+PERSON
+Nehal Goyal, final-year B.Tech Computer Science student at JECRC University,
+Jaipur (2023-2027, CGPA 8.71/10). Aspiring AI engineer, strongest in Python.
+
+STYLE
+- Dark minimal theme: near-black background, soft off-white text, one
+  sunset-orange accent. Subtle gradient glow in the hero. Rounded cards with
+  thin borders. Clean sans-serif font.
+- Sticky top navbar with hamburger menu on mobile. Smooth scroll to sections.
+- Write copy in your own professional, plain wording. Do not copy my text
+  word for word. Keep sentences short and easy to understand.
+
+SECTIONS (in this order)
+1. Hero: name, "Aspiring AI Engineer | Computer Science Student", a
+   two-line intro, buttons "View projects", "Download resume" (links to
+   /resume.pdf) and "Contact me", plus social icon links (GitHub, LinkedIn,
+   email).
+2. About: a short friendly bio covering: strong in Python, interested in AI,
+   cloud and data, still learning, and a personal line about enjoying
+   photography. Add small stat chips: CGPA 8.71, 3 certifications areas
+   (ServiceNow, Google Cloud, NPTEL), JECRC University 2027.
+3. Skills, grouped: Languages (Python, C++, JavaScript, SQL); Core concepts
+   (DSA, OOP, REST APIs, Database fundamentals); Cloud and platforms (Google
+   Cloud, ServiceNow, Git and GitHub); Databases (SQLite, MySQL); Web and
+   backend (HTML, CSS, Flask); Soft skills (adaptability, attention to
+   detail, problem solving, teamwork, analytical thinking). Add a separate
+   "Currently learning" group: React, Next.js, Node.js, MongoDB, generative
+   AI tools.
+4. Experience (timeline):
+   - NPTEL Winter Intern, IIT Roorkee, Jan-Feb 2026 (hybrid): researched
+     Augmented Reality and AI applications in healthcare, education,
+     entertainment and e-commerce; analysed and summarised 5+ research
+     papers into structured documentation under faculty guidance (Prof.
+     Rashmi Gaur); presented findings on AR-based assistance systems.
+   - ServiceNow Trainee, JECRC University, Feb-Mar 2026: selected in a cohort
+     of 120 students; trained in platform fundamentals and application
+     development.
+5. Projects (card grid, with a "featured" first card):
+   - Master₹ Expense Tracker (featured): web app to record income and
+     expenses with category tracking, monthly summaries, balance monitoring
+     and expense-limit alerts. Built with Python Flask, JavaScript, SQLite,
+     HTML, CSS, with a REST-style backend. Academic final-year project in a
+     team of three.
+   - Add a placeholder card "More projects coming soon" linking to my GitHub.
+6. Certifications: ServiceNow Certified System Administrator (2026),
+   ServiceNow Certified Application Developer (2026), Google Cloud Computing
+   Foundations (2025), NPTEL Winter Internship, IIT Roorkee (2026). Each
+   as a small card with room for a credential link.
+7. Beyond code (community and volunteering): Zarurat (NGO teaching
+   underprivileged students), Makerspace (hardware and software club) at my
+   university, Smart India Hackathon volunteer (coordinated 15+ teams),
+   Google Arcade Facilitator (Google Cloud).
+8. Photography: a responsive image gallery with 6 placeholder tiles and a
+   short caption about capturing moments. Images load from /public/photos;
+   include a README note on how to add my own photos.
+9. Contact: short message, email button, LinkedIn, GitHub, and a simple form
+   (name, email, message) that opens the visitor's mail app via mailto:.
+   No backend.
+
+ENGINEERING RULES
+- Keep ALL text in one file, src/data.ts (or lib/data.ts), so I can edit it
+  easily. Use clearly marked TODO placeholders for anything I have not given
+  you: email, phone, LinkedIn URL, GitHub URL, certificate links. NEVER
+  invent these.
+- Semantic HTML5 landmarks, exactly one <h1>, alt text on images, visible
+  keyboard focus, colour contrast that passes WCAG AA.
+- Mobile-first, breakpoints 640 / 768 / 1024. Respect prefers-reduced-motion.
+- SEO: page title and meta description, Open Graph tags, favicon, a
+  sitemap and robots file. Use next/image for photos.
+- Add a /public/resume.pdf placeholder note in the README.
+- Footer: "Designed & developed by Nehal Goyal".
+- Include a README.md with: how to run locally, how to edit data.ts, how to
+  add photos, how to deploy to Vercel, and how to connect a custom domain.
+- Include a .gitignore (node_modules, .next, .env*) and keep the code
+  commented and clean.
+
+Finally run the project and tell me the exact command and address to open.

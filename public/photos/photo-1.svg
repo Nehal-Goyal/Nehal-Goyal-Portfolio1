@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#121218"/>
+  <circle cx="560" cy="180" r="140" fill="#ff6b35" fill-opacity="0.14"/>
+  <path d="M0 440 L240 310 L460 410 L650 280 L800 370 L800 600 L0 600 Z" fill="#181820"/>
+  <rect x="32" y="32" width="736" height="536" rx="16" stroke="#262632" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="400" y="295" text-anchor="middle" fill="#a1a1b0" font-family="system-ui, sans-serif" font-size="22" font-weight="500">Photo 01 · Golden Hour</text>
+  <text x="400" y="330" text-anchor="middle" fill="#6b6b7a" font-family="system-ui, sans-serif" font-size="14">Replace /public/photos/photo-1.svg</text>
+</svg>
